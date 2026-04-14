@@ -1,0 +1,5 @@
+What keyword is used to define a class in Java?;class;A) class;B) struct;C) define;D) object;10
+What does JVM stand for?;Java Virtual Machine;A) Java Virtual Machine;B) Java Variable Method;C) Just Very Much;D) Java Version Manager;10
+Which method is the entry point of a Java program?;main;A) start;B) run;C) main;D) init;15
+What is the default value of an int in Java?;0;A) null;B) 0;C) 1;D) -1;10
+Which keyword is used to inherit a class in Java?;extends;A) implements;B) inherits;C) extends;D) super;15
